@@ -1,5 +1,8 @@
 👋 Bem-vindo ao meu GitHub
+
 💬 30 anos
+
+
 :speaking_head:🔭
 
 Sou Engenheiro de Software Sênior & Tech Lead, com mais de 5 anos de experiência em desenvolvimento de software e mais de 10 anos de atuação no setor de tecnologia. Especialista em Python e com forte foco em desenvolvimento Backend, tenho trilhado uma jornada sólida e consistente na área.
