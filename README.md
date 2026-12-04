@@ -45,7 +45,6 @@
 
 #### 🧭 Sobre mim
 
-- 📍 Belo Horizonte, MG — Brasil
 - 🏗️ Desenho e mantenho plataformas de dados: ingestão, camadas bronze / prata / ouro, data warehouse moderno e APIs de consumo
 - ☁️ Infraestrutura na **AWS** com **Terraform** e **Serverless Framework**
 - 🚀 Fundador da **DED AI** (*Development Engineer Data and Artificial Intelligence*) — consultoria em lakehouse, modernização de DW, analytics e squads ágeis
@@ -71,7 +70,6 @@
 
 #### 🧭 Sobre mí
 
-- 📍 Belo Horizonte, MG — Brasil
 - 🏗️ Diseño y mantengo plataformas de datos: ingesta, capas bronce / plata / oro, data warehouse moderno y APIs de consumo
 - ☁️ Infraestructura en **AWS** con **Terraform** y **Serverless Framework**
 - 🚀 Fundador de **DED AI** (*Development Engineer Data and Artificial Intelligence*) — consultoría en lakehouse, modernización de DW, analytics y squads ágiles
