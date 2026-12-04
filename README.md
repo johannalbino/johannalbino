@@ -1,16 +1,49 @@
-<h1 align="center">Olá, eu sou o Johann 👋</h1>
-<h3 align="center">Engenheiro de Dados · Arquitetura de Dados na AWS · Fundador da DED AI</h3>
+<h1 align="center">Hi, I'm Johann 👋 · Olá, eu sou o Johann · Hola, soy Johann</h1>
+<h3 align="center">Data Engineer · AWS Data Architecture · Founder of DED AI</h3>
 
 <p align="center">
+  <a href="https://github.com/johannalbino"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="https://www.linkedin.com/in/johann-albino/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://johanntech.medium.com/"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
-  <a href="https://github.com/johannalbino"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="https://instagram.com/dedaisystems"><img src="https://img.shields.io/badge/DED%20AI-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram DED AI"/></a>
+</p>
+
+<p align="center">
+  🇺🇸 <b>English</b> &nbsp;·&nbsp; 🇧🇷 <b>Português</b> &nbsp;·&nbsp; 🇪🇸 <b>Español</b><br/>
+  <sub>Click a language below to expand · Clique em um idioma para abrir · Haz clic en un idioma para abrir</sub>
 </p>
 
 ---
 
-### 🧭 Sobre mim
+<details open>
+<summary><h3>🇺🇸 English</h3></summary>
+
+#### 🧭 About me
+
+- 🏗️ I design and run data platforms: ingestion, bronze / silver / gold layers, modern data warehouses and data APIs
+- ☁️ Infrastructure on **AWS** with **Terraform** and **Serverless Framework**
+- 🚀 Founder of **DED AI** (*Development Engineer Data and Artificial Intelligence*) — consulting on lakehouse, DW modernization, analytics and agile squads
+- ✍️ I write about data on [Medium](https://johanntech.medium.com/)
+- 🌎 Open to remote and international opportunities
+
+#### 📌 Featured projects
+
+| Project | Description | Stack |
+|---|---|---|
+| 🌍 [**Real Purchasing Power**](https://poderdecomprareal.netlify.app) | Compares purchasing power and quality of life across the US, Spain, Portugal, Brazil and Paraguay | Vue · Go · API Gateway · Serverless |
+| 🧱 **Data ingestion platform** | Extraction and refinement pipeline in layers (bronze → silver → gold) feeding a modern data warehouse, with internal and external data APIs | Python · Go · AWS S3 · ECS |
+| 💼 **DED AI** | Website for my data consulting company | Vue |
+
+#### ✍️ Recent articles *(in Portuguese)*
+
+- 📝 [How to prepare your DW for the lakehouse without betting the company on a big-bang migration](https://johanntech.medium.com/)
+
+</details>
+
+<details>
+<summary><h3>🇧🇷 Português</h3></summary>
+
+#### 🧭 Sobre mim
 
 - 📍 Belo Horizonte, MG — Brasil
 - 🏗️ Desenho e mantenho plataformas de dados: ingestão, camadas bronze / prata / ouro, data warehouse moderno e APIs de consumo
@@ -19,17 +52,57 @@
 - ✍️ Escrevo sobre dados no [Medium](https://johanntech.medium.com/)
 - 🌎 Aberto a oportunidades remotas e internacionais
 
+#### 📌 Projetos em destaque
+
+| Projeto | Descrição | Stack |
+|---|---|---|
+| 🌍 [**Poder de Compra Real**](https://poderdecomprareal.netlify.app) | Compara poder de compra e qualidade de vida entre EUA, Espanha, Portugal, Brasil e Paraguai | Vue · Go · API Gateway · Serverless |
+| 🧱 **Plataforma de ingestão de dados** | Pipeline de extração e refino em camadas (bronze → prata → ouro) alimentando um data warehouse moderno, com APIs internas e externas de consumo | Python · Go · AWS S3 · ECS |
+| 💼 **DED AI** | Site institucional da minha consultoria de dados | Vue |
+
+#### ✍️ Artigos recentes
+
+- 📝 [Como preparar o seu DW para o lakehouse sem apostar a empresa numa migração big bang](https://johanntech.medium.com/)
+
+</details>
+
+<details>
+<summary><h3>🇪🇸 Español</h3></summary>
+
+#### 🧭 Sobre mí
+
+- 📍 Belo Horizonte, MG — Brasil
+- 🏗️ Diseño y mantengo plataformas de datos: ingesta, capas bronce / plata / oro, data warehouse moderno y APIs de consumo
+- ☁️ Infraestructura en **AWS** con **Terraform** y **Serverless Framework**
+- 🚀 Fundador de **DED AI** (*Development Engineer Data and Artificial Intelligence*) — consultoría en lakehouse, modernización de DW, analytics y squads ágiles
+- ✍️ Escribo sobre datos en [Medium](https://johanntech.medium.com/)
+- 🌎 Abierto a oportunidades remotas e internacionales
+
+#### 📌 Proyectos destacados
+
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| 🌍 [**Poder de Compra Real**](https://poderdecomprareal.netlify.app) | Compara el poder adquisitivo y la calidad de vida entre EE. UU., España, Portugal, Brasil y Paraguay | Vue · Go · API Gateway · Serverless |
+| 🧱 **Plataforma de ingesta de datos** | Pipeline de extracción y refinamiento por capas (bronce → plata → oro) que alimenta un data warehouse moderno, con APIs internas y externas de consumo | Python · Go · AWS S3 · ECS |
+| 💼 **DED AI** | Sitio web de mi consultoría de datos | Vue |
+
+#### ✍️ Artículos recientes *(en portugués)*
+
+- 📝 [Cómo preparar tu DW para el lakehouse sin apostar la empresa a una migración big bang](https://johanntech.medium.com/)
+
+</details>
+
 ---
 
-### 🛠️ Stack
+### 🛠️ Tech Stack · Tecnologias · Tecnologías
 
-**Dados & Cloud**
+**Data & Cloud**
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=aws,terraform,postgres&theme=dark" alt="AWS, Terraform, SQL"/>
 </p>
 
-**Linguagens & Frameworks**
+**Languages & Frameworks · Linguagens · Lenguajes**
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=py,go,vue,js&theme=dark" alt="Python, Go, Vue, JavaScript"/>
@@ -43,33 +116,16 @@
 
 ---
 
-### 📌 Projetos em destaque
-
-| Projeto | Descrição | Stack |
-|---|---|---|
-| 🌍 [**Poder de Compra Real**](https://poderdecomprareal.netlify.app) | Compara poder de compra e qualidade de vida entre EUA, Espanha, Portugal, Brasil e Paraguai | Vue · Go · API Gateway · Serverless |
-| 🧱 **Plataforma de ingestão de dados** | Pipeline de extração e refino em camadas (bronze → prata → ouro) alimentando um data warehouse moderno, com APIs internas e externas de consumo | Python · Go · AWS S3 · ECS |
-| 💼 **DED AI** | Site institucional da consultoria de dados | Vue |
-
----
-
-### ✍️ Artigos recentes
-
-- 📝 [Como preparar o seu DW para o lakehouse sem apostar a empresa numa migração big bang](https://johanntech.medium.com/)
-- 📚 Veja todos em [johanntech.medium.com](https://johanntech.medium.com/)
-
----
-
-### 📊 Estatísticas
+### 📊 GitHub Stats · Estatísticas · Estadísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=johannalbino&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=johannalbino&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=johannalbino&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=johannalbino&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 </p>
 
 ---
 
 <p align="center">
-  <i>"Dados confiáveis não são um projeto — são uma prática."</i><br/>
-  ⭐ Vamos conversar? Me chama no <a href="https://www.linkedin.com/in/johann-albino/">LinkedIn</a>.
+  <i>"Reliable data isn't a project — it's a practice."</i><br/>
+  ⭐ Let's talk! · Vamos conversar! · ¡Hablemos! → <a href="https://www.linkedin.com/in/johann-albino/">LinkedIn</a>
 </p>
