@@ -33,7 +33,7 @@
 | 🌍 [**Real Purchasing Power**](https://poderdecomprareal.com.br) | Compares purchasing power and quality of life across the US, Spain, Portugal, Brazil and Paraguay | Vue · Go · API Gateway · Serverless · Netlify |
 | ⚖️ [**Guimarães Advogados**](https://guimaraesadvogados.com.br) | Website for a law firm in Sabará/MG (family, civil and social security law) | Netlify |
 | 🏃 [**RGOL Performance**](https://rgolperformance.com.br) | Website for a running and performance coach | Netlify |
-| 🏗️ **Civil Works Conference** | Event website | Netlify |
+| 🏗️ [**Civil Works Conference**](https://civil-works-conference.netlify.app/) | Event website | Netlify |
 | 🧱 **Data ingestion platform** | Extraction and refinement pipeline in layers (bronze → silver → gold) feeding a modern data warehouse, with internal and external data APIs | Python · Go · AWS S3 · ECS |
 
 #### ✍️ Recent articles *(in Portuguese)*
@@ -60,7 +60,7 @@
 | 🌍 [**Poder de Compra Real**](https://poderdecomprareal.com.br) | Compara poder de compra e qualidade de vida entre EUA, Espanha, Portugal, Brasil e Paraguai | Vue · Go · API Gateway · Serverless · Netlify |
 | ⚖️ [**Guimarães Advogados**](https://guimaraesadvogados.com.br) | Site de escritório de advocacia em Sabará/MG (Direito Civil, de Família e Previdenciário) | Netlify |
 | 🏃 [**RGOL Performance**](https://rgolperformance.com.br) | Site de treinador de corrida e performance | Netlify |
-| 🏗️ **Civil Works Conference** | Site de evento | Netlify |
+| 🏗️ [**Civil Works Conference**](https://civil-works-conference.netlify.app/) | Site de evento | Netlify |
 | 🧱 **Plataforma de ingestão de dados** | Pipeline de extração e refino em camadas (bronze → prata → ouro) alimentando um data warehouse moderno, com APIs internas e externas de consumo | Python · Go · AWS S3 · ECS |
 
 #### ✍️ Artigos recentes
@@ -87,7 +87,7 @@
 | 🌍 [**Poder de Compra Real**](https://poderdecomprareal.com.br) | Compara el poder adquisitivo y la calidad de vida entre EE. UU., España, Portugal, Brasil y Paraguay | Vue · Go · API Gateway · Serverless · Netlify |
 | ⚖️ [**Guimarães Advogados**](https://guimaraesadvogados.com.br) | Sitio web de un despacho de abogados en Sabará/MG (derecho civil, de familia y de seguridad social) | Netlify |
 | 🏃 [**RGOL Performance**](https://rgolperformance.com.br) | Sitio web de un entrenador de running y rendimiento | Netlify |
-| 🏗️ **Civil Works Conference** | Sitio web de un evento | Netlify |
+| 🏗️ [**Civil Works Conference**](https://civil-works-conference.netlify.app/) | Sitio web de un evento | Netlify |
 | 🧱 **Plataforma de ingesta de datos** | Pipeline de extracción y refinamiento por capas (bronce → plata → oro) que alimenta un data warehouse moderno, con APIs internas y externas de consumo | Python · Go · AWS S3 · ECS |
 
 #### ✍️ Artículos recientes *(en portugués)*
