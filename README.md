@@ -5,6 +5,7 @@
   <a href="https://github.com/johannalbino"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="https://www.linkedin.com/in/johann-albino/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://johanntech.medium.com/"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
+  <a href="https://dedai.com.br"><img src="https://img.shields.io/badge/dedai.com.br-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site DED AI"/></a>
   <a href="https://instagram.com/dedaisystems"><img src="https://img.shields.io/badge/DED%20AI-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram DED AI"/></a>
 </p>
 
@@ -22,7 +23,7 @@
 
 - 🏗️ I design and run data platforms: ingestion, bronze / silver / gold layers, modern data warehouses and data APIs
 - ☁️ Infrastructure on **AWS** with **Terraform** and **Serverless Framework**
-- 🚀 Founder of **DED AI** (*Development Engineer Data and Artificial Intelligence*) — consulting on lakehouse, DW modernization, analytics and agile squads
+- 🚀 Founder of [**DED AI**](https://dedai.com.br) (*Development Engineer Data and Artificial Intelligence*) — consulting on lakehouse, DW modernization, analytics and agile squads → 🌐 [dedai.com.br](https://dedai.com.br)
 - ✍️ I write about data on [Medium](https://johanntech.medium.com/)
 - 🌎 Open to remote and international opportunities
 
@@ -49,7 +50,7 @@
 
 - 🏗️ Desenho e mantenho plataformas de dados: ingestão, camadas bronze / prata / ouro, data warehouse moderno e APIs de consumo
 - ☁️ Infraestrutura na **AWS** com **Terraform** e **Serverless Framework**
-- 🚀 Fundador da **DED AI** (*Development Engineer Data and Artificial Intelligence*) — consultoria em lakehouse, modernização de DW, analytics e squads ágeis
+- 🚀 Fundador da [**DED AI**](https://dedai.com.br) (*Development Engineer Data and Artificial Intelligence*) — consultoria em lakehouse, modernização de DW, analytics e squads ágeis → 🌐 [dedai.com.br](https://dedai.com.br)
 - ✍️ Escrevo sobre dados no [Medium](https://johanntech.medium.com/)
 - 🌎 Aberto a oportunidades remotas e internacionais
 
@@ -76,7 +77,7 @@
 
 - 🏗️ Diseño y mantengo plataformas de datos: ingesta, capas bronce / plata / oro, data warehouse moderno y APIs de consumo
 - ☁️ Infraestructura en **AWS** con **Terraform** y **Serverless Framework**
-- 🚀 Fundador de **DED AI** (*Development Engineer Data and Artificial Intelligence*) — consultoría en lakehouse, modernización de DW, analytics y squads ágiles
+- 🚀 Fundador de [**DED AI**](https://dedai.com.br) (*Development Engineer Data and Artificial Intelligence*) — consultoría en lakehouse, modernización de DW, analytics y squads ágiles → 🌐 [dedai.com.br](https://dedai.com.br)
 - ✍️ Escribo sobre datos en [Medium](https://johanntech.medium.com/)
 - 🌎 Abierto a oportunidades remotas e internacionales
 
@@ -131,5 +132,5 @@
 
 <p align="center">
   <i>"Reliable data isn't a project — it's a practice."</i><br/>
-  ⭐ Let's talk! · Vamos conversar! · ¡Hablemos! → <a href="https://www.linkedin.com/in/johann-albino/">LinkedIn</a>
+  ⭐ Let's talk! · Vamos conversar! · ¡Hablemos! → <a href="https://www.linkedin.com/in/johann-albino/">LinkedIn</a> · <a href="https://dedai.com.br">dedai.com.br</a>
 </p>
